@@ -1,7 +1,7 @@
 측량학2 두번째 과제입니다.
 
 1. csv파일을 필요한 자료를 골라서 피벗테이블로 만들기  
-![image](https://user-images.githubusercontent.com/112861502/189682658-30da34f3-7517-4378-ba12-8f8d7213acbe.png)  
+<img width="956" alt="준수1" src="https://user-images.githubusercontent.com/112861502/190029212-604af9b3-89f0-452a-8fc4-a74090c32a4a.png">    
 
 2. 런던 지역 모양을 불러오기  
 ![image](https://user-images.githubusercontent.com/112861502/189682845-5802ba63-917b-4bd1-80c6-dfe723eff2c2.png)  
