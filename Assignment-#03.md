@@ -2,7 +2,7 @@
 우선 rstudio를 설치하고, packages를 다운받습니다.
 모든 파일들을 다운받고, 다음과 같이 진행합니다.
 
-**1. 런던 shape파일을 불러오기  **
+**1. 런던 shape파일을 불러오기**
 <img width="960" alt="1" src="https://user-images.githubusercontent.com/112861502/191056215-1f1a5e11-c302-4832-9b45-f25c1606d353.png">  
 
 주의할 점은, 본인의 컴퓨터 및 노트북에 저장되어있는 파일 주소를 입력해야 한다는 것입니다.
