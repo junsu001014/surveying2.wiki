@@ -1,6 +1,6 @@
-**측량학 3번째 과제 RStudio를 이용해서 geopackage 만들기입니다.**
-**우선 rstudio를 설치하고, packages를 다운받습니다.**
-**모든 파일들을 다운받고, 다음과 같이 진행합니다.**
+**측량학 3번째 과제 RStudio를 이용해서 geopackage 만들기입니다.**  
+**우선 rstudio를 설치하고, packages를 다운받습니다.**  
+**모든 파일들을 다운받고, 다음과 같이 진행합니다.**  
 
 **1. 런던 shape파일을 불러오기**
 <img width="960" alt="1" src="https://user-images.githubusercontent.com/112861502/191056215-1f1a5e11-c302-4832-9b45-f25c1606d353.png">  
@@ -30,4 +30,4 @@
 <img width="960" alt="7" src="https://user-images.githubusercontent.com/112861502/191057985-cf64c55c-3bf4-46c3-8639-851b8970d75d.png">  
 
 **8. 최종 완성본**
-<img width="340" alt="8" src="https://user-images.githubusercontent.com/112861502/191058063-d9a7c624-99e0-4fba-b547-f0d453692a0e.png">  
+<img width="340" alt="8" src="https://user-images.githubusercontent.com/112861502/191058063-d9a7c624-99e0-4fba-b547-f0d453692a0e.png">    
