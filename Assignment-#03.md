@@ -40,7 +40,7 @@
 <img width="960" alt="7" src="https://user-images.githubusercontent.com/112861502/191057985-cf64c55c-3bf4-46c3-8639-851b8970d75d.png">  
     
   
-**8. 최종 완성본**
+**8. 최종 완성본**  
 <img width="340" alt="8" src="https://user-images.githubusercontent.com/112861502/191058063-d9a7c624-99e0-4fba-b547-f0d453692a0e.png">  
 
     
