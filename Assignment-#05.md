@@ -29,4 +29,4 @@ Chapter 5  Map Making에서  5.6.1부터 5.6.4까지 따라하기
 <img width="898" alt="nine" src="https://user-images.githubusercontent.com/112861502/198875010-eb0c4d23-6ee1-4b6c-a8e1-e77fc8d1a916.png">   
 
 **9. 영국의 지역 이름을 라벨에 추가시키고 난 후 완성본**
-<img width="749" alt="ten" src="https://user-images.githubusercontent.com/112861502/198875043-363c7c55-c297-4733-ae84-25eeec05ff85.png">  
+<img width="898" alt="2222" src="https://user-images.githubusercontent.com/112861502/198875257-dded25a4-ef12-4b3e-ae10-02e7a676b2ce.png">
